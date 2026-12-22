@@ -4,5 +4,5 @@ window.SYNC_LEGAL_CONFIG = Object.freeze({
   draft: false,
   operatorName: "Feridun Alaçam",
   supportEmail: "feridun.alacam@gmail.com",
-  effectiveDate: "12 November 2026"
+  effectiveDate: "22 December 2026"
 });
